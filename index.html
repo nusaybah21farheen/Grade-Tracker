@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Grades</title>
+    <meta name="description" content="Track internal marks, final exams, target grades and tasks." />
+    <meta name="theme-color" content="#edf1f8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Grades" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <script>try{var a=JSON.parse(localStorage.getItem('grade-tracker-appearance')||'{}'),r=document.documentElement;r.dataset.theme=a.mode==='dark'||(a.mode!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';r.dataset.accent=a.accent||'ocean'}catch(e){}</script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
